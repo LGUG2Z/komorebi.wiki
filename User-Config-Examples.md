@@ -14,6 +14,11 @@ FocusWorkspace(0)
 return
 
 ; etc
+
+; if things get buggy, often a retile will fix it
+!+r::
+Retile()
+return
 ```
 
 [Full Config](https://gist.github.com/QuinnCiccoretti/d22230303ad08f6247dfce48d46d9914)
