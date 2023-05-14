@@ -2,9 +2,9 @@
 
 # Before you go down
 > some keys aren't listes as 
-### a-z
-### 1-9,0
-### F1 - F24
+### ~~a-z~~
+### ~~1-9,0~~
+### ~~F1 - F24~~
 
 
 # Mouse 
@@ -58,3 +58,4 @@
 #### note many keys are removed such *misleading*
 * <\> and \\ `oem102` u can use comma+shift 
 * oem_8
+
